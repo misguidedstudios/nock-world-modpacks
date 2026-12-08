@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-07T19:55:05.7981459-08:00",
+    "updated":  "2026-12-07T20:08:33.0123590-08:00",
     "revision":  "Nock World Rev 1.03",
     "inRevision":  [
                        "padel",
@@ -17,9 +17,9 @@
                       "size":  36520430,
                       "sha256":  "7c889d3e6f7bd92105b42fd5a4abe72b385e375b946f7f51626f4c7d75b5e74e",
                       "download":  "https://github.com/misguidedstudios/nock-world-modpacks/releases/download/padel-v0.2/padel-0.2.nockmodpack",
-                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/padel.png",
                       "published":  "2026-12-07",
-                      "contents":  "053353499828c40cd1754f9d48a3f419c343be3b36c81ab9efac32232b73eb3b"
+                      "contents":  "053353499828c40cd1754f9d48a3f419c343be3b36c81ab9efac32232b73eb3b",
+                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/padel.png"
                   },
                   {
                       "id":  "spiral_climb",
@@ -31,9 +31,9 @@
                       "size":  128883,
                       "sha256":  "5fe53f9c516b6a8a7cf5838dad17df3d5736f9bea0b88f6d5baa97fa4e4a1d61",
                       "download":  "https://github.com/misguidedstudios/nock-world-modpacks/releases/download/spiral_climb-v0.1/spiral_climb-0.1.nockmodpack",
-                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/spiral_climb.png",
                       "published":  "2026-12-07",
-                      "contents":  "41f580e0c7a3a5092e67e88cfdeb4aeeaa1dce71176f096af7c797c0c22ce369"
+                      "contents":  "41f580e0c7a3a5092e67e88cfdeb4aeeaa1dce71176f096af7c797c0c22ce369",
+                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/spiral_climb.jpg"
                   }
               ]
 }
