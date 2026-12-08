@@ -1,0 +1,37 @@
+{
+    "format":  1,
+    "updated":  "2026-12-07T19:53:37.2641189-08:00",
+    "revision":  "Nock World Rev 1.03",
+    "inRevision":  [
+                       "padel",
+                       "spiral_climb"
+                   ],
+    "packs":  [
+                  {
+                      "id":  "padel",
+                      "name":  "Padel",
+                      "version":  "0.2",
+                      "author":  "Nock World",
+                      "description":  "Experimental padel: the Padel Sky court with its glass walls and net, the Padel game mode, and ten paddles.",
+                      "holds":  "1 game mode, 1 map, 10 paddles",
+                      "size":  36520430,
+                      "sha256":  "7c889d3e6f7bd92105b42fd5a4abe72b385e375b946f7f51626f4c7d75b5e74e",
+                      "download":  "https://github.com/misguidedstudios/nock-world-modpacks/releases/download/padel-v0.2/padel-0.2.nockmodpack",
+                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/padel.png",
+                      "published":  "2026-12-07"
+                  },
+                  {
+                      "id":  "spiral_climb",
+                      "name":  "Spiral Climb",
+                      "version":  "0.1",
+                      "author":  "Nock World",
+                      "description":  "A co-op climb up a spiral tower to a golden goal at its top: the Spiral Tower map and the Spiral Climb game mode.",
+                      "holds":  "1 game mode, 1 map",
+                      "size":  128883,
+                      "sha256":  "5fe53f9c516b6a8a7cf5838dad17df3d5736f9bea0b88f6d5baa97fa4e4a1d61",
+                      "download":  "https://github.com/misguidedstudios/nock-world-modpacks/releases/download/spiral_climb-v0.1/spiral_climb-0.1.nockmodpack",
+                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/spiral_climb.png",
+                      "published":  "2026-12-07"
+                  }
+              ]
+}
