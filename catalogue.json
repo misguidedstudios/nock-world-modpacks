@@ -1,10 +1,10 @@
 {
     "format":  1,
-    "updated":  "2026-12-08T21:15:11.3605179-08:00",
+    "updated":  "2026-12-08T21:15:48.8575895-08:00",
     "revision":  "Nock World Rev 1.12",
-    "inRevision":  {
+    "inRevision":  [
 
-                   },
+                   ],
     "packs":  [
                   {
                       "id":  "padel",
@@ -31,8 +31,8 @@
                       "sha256":  "3822bcf3ddf61c1c1eb39da26609b75bc74efa77d34c2919070de898e19e1552",
                       "contents":  "562d83c5a1d3657c73ee9a55d5c3d7ca9204372cd36f1ea0c8a68aeb3cd0f0bc",
                       "download":  "https://github.com/misguidedstudios/nock-world-modpacks/releases/download/pokemon_stadium-v0.1/pokemon_stadium-0.1.nockmodpack",
-                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/pokemon_stadium.png",
-                      "published":  "2026-12-08"
+                      "published":  "2026-12-08",
+                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/pokemon_stadium.png"
                   },
                   {
                       "id":  "spiral_climb",
