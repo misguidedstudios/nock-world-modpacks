@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-08T21:15:48.8575895-08:00",
+    "updated":  "2026-12-08T21:27:19.0929779-08:00",
     "revision":  "Nock World Rev 1.12",
     "inRevision":  [
 
@@ -23,16 +23,16 @@
                   {
                       "id":  "pokemon_stadium",
                       "name":  "Pokemon Stadium",
-                      "version":  "0.1",
+                      "version":  "0.2",
                       "author":  "Nock World",
-                      "description":  "The Pokemon Stadium maps: the stadium, its skies, and Tangier by day, by night and by night with a tall ceiling.",
+                      "description":  "The Pokemon Stadium maps: the stadium, its skies, and Tangier by day and by night, played in Standard; and Tangier by night with a tall ceiling, played in Sky Goals.",
                       "holds":  "5 maps",
-                      "size":  124820272,
-                      "sha256":  "3822bcf3ddf61c1c1eb39da26609b75bc74efa77d34c2919070de898e19e1552",
-                      "contents":  "562d83c5a1d3657c73ee9a55d5c3d7ca9204372cd36f1ea0c8a68aeb3cd0f0bc",
-                      "download":  "https://github.com/misguidedstudios/nock-world-modpacks/releases/download/pokemon_stadium-v0.1/pokemon_stadium-0.1.nockmodpack",
-                      "published":  "2026-12-08",
-                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/pokemon_stadium.png"
+                      "size":  124820404,
+                      "sha256":  "4e3a0675a8c0e5ca3eb7d37677b3870da1060f18ada5fa618737ec0c5e0834af",
+                      "contents":  "050b1c532993ca4eef2b1462fc5c5d88a8acef973b4b876e1b8f40fd00223c58",
+                      "download":  "https://github.com/misguidedstudios/nock-world-modpacks/releases/download/pokemon_stadium-v0.2/pokemon_stadium-0.2.nockmodpack",
+                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/pokemon_stadium.png",
+                      "published":  "2026-12-08"
                   },
                   {
                       "id":  "spiral_climb",

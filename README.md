@@ -8,7 +8,24 @@ Or download a `.nockmodpack` from [Releases](https://github.com/misguidedstudios
 | modPack | Version | What's in it |
 |---|---|---|
 | **Padel** | 0.2 | 1 game mode, 1 map, 10 paddles. Experimental padel: the Padel Sky court with its glass walls and net, the Padel game mode, and ten paddles. |
-| **Pokemon Stadium** | 0.1 | 5 maps. The Pokemon Stadium maps: the stadium, its skies, and Tangier by day, by night and by night with a tall ceiling. |
+| **Pokemon Stadium** | 0.2 | 5 maps. The Pokemon Stadium maps: the stadium, its skies, and Tangier by day and by night, played in Standard; and Tangier by night with a tall ceiling, played in Sky Goals. |
 | **Spiral Climb** | 0.1 | 1 game mode, 1 map. A co-op climb up a spiral tower to a golden goal at its top: the Spiral Tower map and the Spiral Climb game mode. |
 
 Nock World Rev 1.12 holds no modPacks: get the ones you want from the Nock World Hub's MODS page.
+
+## For modders: which game mode a map lists
+
+A map names the one game mode it's played in with `"gameMode"` in its `package.json` (it ships in the map's manifest, inside your modPack, so the rule goes
+wherever the pack goes). Choosing that map switches to its mode, and choosing another mode moves players off the map, each with a prompt. A map with no `"gameMode"`
+can be played in any mode a player picks.
+
+| The map | List | Why |
+|---|---|---|
+| A standard-height court (the normal ceiling) | `"gameMode": "standard"` | Sky Goals raises the ceiling, which a standard-height map isn't made for: it mustn't be played in Sky Goals. |
+| A tall court (`"ceilingScale": 2`, the tall ceiling) | `"gameMode": "sky_goals"` | A tall map is made for Sky Goals, and is played in it only. |
+| An arena of its own shape (like Padel Sky) | its own mode, e.g. `"gameMode": "padel"` | Put the mode's file in your pack's `gamemodes` folder; it can name the map (`"map"`) and lock the weapon (`"weapon"`: `"paddle"`, `"sling"` or one weapon's id). |
+
+Example: **Pokemon Stadium** lists `"standard"` on its four standard-height maps and `"sky_goals"` on Tangier Night Tall.
+
+Today a map lists one mode, so `"standard"` also keeps any other mode off a standard-height map. A later Nock World will let a map list the modes it refuses instead,
+so new modes can be played on standard-height maps. Name only your own pack's maps in your modes: Nock World's own maps and their modes change only with a Nock World update.
