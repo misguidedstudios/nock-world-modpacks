@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-19T22:13:09.0094066-08:00",
+    "updated":  "2026-12-19T22:19:56.0676313-08:00",
     "revision":  "Nock World Rev 1.13",
     "inRevision":  [
 
@@ -17,8 +17,8 @@
                       "sha256":  "b8092d539d364da3925579a718ae1d84d104d5eeceac6c073fe9a1e7ab00cbce",
                       "contents":  "a80aa983137f8d172b9e201e8ce9731e194e8b22fb410311c87cfed59d71354e",
                       "download":  "https://github.com/misguidedstudios/nock-world-modpacks/releases/download/baseball-v0.4/baseball-0.4.nockmodpack",
-                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/baseball.png",
-                      "published":  "2026-12-19"
+                      "published":  "2026-12-19",
+                      "picture":  "https://raw.githubusercontent.com/misguidedstudios/nock-world-modpacks/main/pictures/baseball.png"
                   },
                   {
                       "id":  "padel",
